@@ -58,7 +58,8 @@
 |---|---|---|
 | [Win64 DLL Injector](https://github.com/Zibgame/win32-dll-injector) | Windows internals | Process-memory and DLL-loading research on Windows x64. |
 | [C2 Windows x64](https://github.com/Zibgame/C2-Windows-x64) | Network security | A Winsock command-channel lab built for protocol and detection research. |
-| [ASM Lib](https://github.com/Zibgame/asm-lib) | x86-64 Assembly | A low-level assembly library and collection of systems exercises. |
+| [ft_libASM](https://github.com/Zibgame/ft_libasm) | x86-64 Assembly | A low-level assembly library and collection of systems exercises. |
+| [ft_malloc](https://github.com/Zibgame/ft_malloc) | C++ · Memory management | Custom thread-safe memory allocator using mmap. |
 | [TUI Debugger Win64](https://github.com/Zibgame/TUI-Debugger-Win64) | Debugging · Win64 | An in-development terminal debugger for registers, assembly, breakpoints and process state. |
 | [UDP Flood Win64](https://github.com/Zibgame/UDP-Flood-Win64) | Network lab | Educational traffic-stress implementation for isolated and authorized environments. |
 | [Mockify](https://github.com/Zibgame/Mockify) | Python · Automation | An AI-assisted mockup pipeline with automated visual inspection and iterative quality control. |
