@@ -7,9 +7,10 @@ on:
   push:
     branches: ["main"]
     paths:
-      - "assets/build.pyc"
+      - "assets/build.py"
       - "assets/builder/**"
       - "assets/source/**"
+      - ".github/workflows/refresh-profile.yml"
 
 permissions:
   contents: write
@@ -33,7 +34,7 @@ jobs:
       - name: Generate self-hosted profile assets
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        run: python assets/build.pyc
+        run: python assets/build.py
 
       - name: Commit telemetry changes when needed
         run: |
