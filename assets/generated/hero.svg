@@ -52,19 +52,19 @@ text,tspan{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mo
 
     <path d="M28 252H485" stroke="#1D3354"/>
     
-      <text x="28" y="280" class="sans" font-size="23" font-weight="700" fill="#DCE9F7">56</text>
+      <text x="28" y="280" class="sans" font-size="23" font-weight="700" fill="#DCE9F7">61</text>
       <text x="28" y="298" class="micro muted">PUBLIC REPOS</text>
     
     
-      <text x="145" y="280" class="sans" font-size="23" font-weight="700" fill="#DCE9F7">61</text>
+      <text x="145" y="280" class="sans" font-size="23" font-weight="700" fill="#DCE9F7">65</text>
       <text x="145" y="298" class="micro muted">STARS</text>
     
     
-      <text x="230" y="280" class="sans" font-size="23" font-weight="700" fill="#DCE9F7">39</text>
+      <text x="230" y="280" class="sans" font-size="23" font-weight="700" fill="#DCE9F7">43</text>
       <text x="230" y="298" class="micro muted">FOLLOWERS</text>
     
     
-      <text x="355" y="280" class="sans" font-size="23" font-weight="700" fill="#DCE9F7">35</text>
+      <text x="355" y="280" class="sans" font-size="23" font-weight="700" fill="#DCE9F7">39</text>
       <text x="355" y="298" class="micro muted">FOLLOWING</text>
     
 
