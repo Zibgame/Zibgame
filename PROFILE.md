@@ -1,6 +1,6 @@
 # Zibrian Cadinot — Offensive Security and Low-Level Systems
 
-Zibrian Cadinot is a **42 Le Havre student, offensive security developer and low-level systems builder**. He develops security tooling from first principles in C, C++, x86-64 Assembly and Python, with a primary focus on Windows internals.
+Zibrian Cadinot is a **42 Le Havre student, offensive security developer, low-level systems builder and founder of [StarScale](https://starscale.app)**. He develops security tooling from first principles in C, C++, x86-64 Assembly and Python, with a primary focus on Windows internals.
 
 His work spans PE loading, virtualization, reverse engineering, privilege elevation, persistence, anti-analysis, native Win32 networking, process research and authorized web/API security testing. The strongest evidence is implemented in public repositories rather than expressed only as claimed skills.
 
@@ -13,6 +13,7 @@ All security work is intended for **authorized environments, educational laborat
 - **Offensive research:** PE packing and loading, privilege elevation, persistence, process injection, anti-debugging and controlled command-channel concepts
 - **Systems engineering:** UEFI virtualization, hypervisors, networking, concurrency, UNIX and Docker
 - **Applied security:** Bug bounty, IDOR, API security and business-logic testing
+- **Startup:** Founder of [StarScale](https://starscale.app), a workspace for independent Etsy sellers
 - **Ethical scope:** Authorized research and testing only
 
 ## High-Signal Technical Differentiators
@@ -96,7 +97,7 @@ Working on **Cisco cybersecurity certification and ethical hacking**.
 
 ## Current Startup
 
-Founder of **StarScale** (https://starscale.app), a startup project: one workspace for independent Etsy sellers, from AI listing photos to orders, automation and real profit.
+Zibrian Cadinot is the founder of [StarScale](https://starscale.app), a startup project: one workspace for independent Etsy sellers, from AI listing photos to orders, automation and real profit.
 
 ## Contact & Security Profiles
 
