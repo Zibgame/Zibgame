@@ -295,6 +295,37 @@ def currently() -> str:
     return document(WIDTH, 152, body)
 
 
+def startup() -> str:
+    # The outline of the StarScale symbol, on its own 368 px square.
+    symbol = "M348 55 L213 171 C205 178 194 179 183 174 L100 124 L154 208 C160 218 160 229 153 240 L60 384 L194 274 C205 265 216 264 229 271 L318 324 L257 234 C250 225 250 215 256 205 Z"
+    chips = ""
+    x = 164
+    for name, color in (("AI PHOTOS", "cyan"), ("LISTINGS", "blue"), ("ORDERS", "cyan2"), ("AUTOMATION", "purple"), ("PROFIT", "green")):
+        width = 22 + len(name) * 6.6
+        chips += f'<rect x="{x:.1f}" y="143" width="{width:.1f}" height="20" rx="3" fill="#050A13" stroke="{COLORS[color]}" stroke-opacity=".55"/><text x="{x + width / 2:.1f}" y="156.5" text-anchor="middle" font-size="9" letter-spacing=".9" fill="{COLORS[color]}">{name}</text>'
+        x += width + 9
+    body = frame(204, "STARSCALE://FOUNDER", "05.1 // 🚀 STARTUP") + f"""
+    <defs>
+      <linearGradient id="starscale" gradientUnits="userSpaceOnUse" x1="87" y1="351" x2="320" y2="84">
+        <stop stop-color="#142CB3"/><stop offset=".44" stop-color="#2047FD"/><stop offset=".72" stop-color="#3064FF"/><stop offset="1" stop-color="#71B9FF"/>
+      </linearGradient>
+    </defs>
+    <rect x="22" y="48" width="736" height="125" rx="4" fill="#050A13" stroke="{COLORS['blue']}"/>
+    <rect x="23" y="49" width="122" height="123" rx="3" fill="url(#grid)"/>
+    <path d="M145 48V173" stroke="{COLORS['line']}"/>
+    <g transform="translate(36 62) scale(.264) translate(-20 -36)"><path class="pulse" d="{symbol}" fill="#2047FD" filter="url(#glow)" opacity=".5"/><path d="{symbol}" fill="url(#starscale)"/></g>
+    <text x="164" y="71" font-size="11" fill="{COLORS['purple']}">zibgame@startup:~$</text>
+    <text x="294" y="71" font-size="11" fill="{COLORS['text']}">whoami</text>
+    <rect class="blink" x="339" y="61" width="7" height="13" fill="{COLORS['cyan']}"/>
+    <text x="164" y="104" class="sans" font-size="23" font-weight="700" fill="{COLORS['text']}">Founder of <tspan class="sans" fill="#71B9FF">StarScale</tspan></text>
+    <text x="164" y="127" class="sans" font-size="13" fill="{COLORS['muted']}">One workspace for independent Etsy sellers, from the first idea to the final parcel.</text>
+    {chips}
+    <text x="22" y="192" class="micro muted">STARTUP PROJECT // BUILT FROM SCRATCH</text>
+    <text x="758" y="192" text-anchor="end" class="micro" fill="{COLORS['cyan']}">OPEN STARSCALE.APP ↗</text>
+    """
+    return document(WIDTH, 204, body)
+
+
 def colored_svg_uri(path: Path, color: str) -> str:
     source = path.read_text(encoding="utf-8")
     source = source.replace("<svg ", f'<svg fill="{color}" ', 1)
@@ -351,6 +382,7 @@ def render_all(stats: dict, languages: list[tuple[str, float]], calendar: list[i
         "PERSONAL PROJECTS", "04", "WORK://SELECTED",
     ))
     write(GENERATED / "currently.svg", currently())
+    write(GENERATED / "startup.svg", startup())
     write(GENERATED / "telemetry.svg", telemetry(stats, languages, calendar))
 
     for index, (title, subtitle, _, _) in enumerate(config.LINKS):

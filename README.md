@@ -73,13 +73,13 @@
 
 </details>
 
-## Startup project
-
-**Founder of [StarScale](https://starscale.app)** — a startup project: one workspace for independent Etsy sellers, from AI listing photos to orders, automation and real profit.
-
 ## Current focus
 
 <a id="current-focus-card" href="#current-focus-card" aria-label="Current focus"><img src="./assets/generated/currently.svg" alt="Current learning and engineering focus" width="100%"></a>
+
+## Current startup
+
+<a id="current-startup-card" href="https://starscale.app" aria-label="StarScale, current startup"><img src="./assets/generated/startup.svg" alt="Zibrian Cadinot, founder of StarScale — one workspace for independent Etsy sellers: AI photos, listings, orders, automation and profit" width="100%"></a>
 
 ## GitHub activity
 
@@ -192,6 +192,10 @@ The following list preserves the deliberate priority order. It leads with the wo
 ## Current Focus
 
 Working on **Cisco cybersecurity certification and ethical hacking**.
+
+## Current Startup
+
+Founder of **StarScale** (https://starscale.app), a startup project: one workspace for independent Etsy sellers, from AI listing photos to orders, automation and real profit.
 
 ## Contact & Security Profiles
 

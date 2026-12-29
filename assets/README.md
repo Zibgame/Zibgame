@@ -15,6 +15,7 @@ The generator updates:
 - `toolchain-v5.svg` — animated single-row toolchain using the original repository icons;
 - `projects-42-header.svg` and `personal-projects-header.svg` — compact project-section headers;
 - `currently.svg` — current learning focus;
+- `startup.svg` — current startup, linked to its website;
 - `telemetry.svg` — repository, language and contribution data;
 - `contact-*.svg` — neutral contact cards;
 - `PROFILE.md` — standalone machine-readable profile data;

@@ -89,6 +89,10 @@ The following list preserves the deliberate priority order. It leads with the wo
 
 Working on **Cisco cybersecurity certification and ethical hacking**.
 
+## Current Startup
+
+Founder of **StarScale** (https://starscale.app), a startup project: one workspace for independent Etsy sellers, from AI listing photos to orders, automation and real profit.
+
 ## Contact & Security Profiles
 
 - Portfolio: https://zibgame.github.io
