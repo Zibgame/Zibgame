@@ -295,28 +295,6 @@ def currently() -> str:
     return document(WIDTH, 152, body)
 
 
-def startup() -> str:
-    # Same card as currently(), with the StarScale symbol (drawn on its own 368 px square) at the end of the line.
-    symbol = "M348 55 L213 171 C205 178 194 179 183 174 L100 124 L154 208 C160 218 160 229 153 240 L60 384 L194 274 C205 265 216 264 229 271 L318 324 L257 234 C250 225 250 215 256 205 Z"
-    body = frame(170, "NOW://BUILDING", "🚀 STARTUP") + f"""
-    <defs>
-      <linearGradient id="starscale" gradientUnits="userSpaceOnUse" x1="87" y1="351" x2="320" y2="84">
-        <stop stop-color="#2047FD"/><stop offset=".6" stop-color="{COLORS['blue']}"/><stop offset="1" stop-color="{COLORS['cyan']}"/>
-      </linearGradient>
-    </defs>
-    <rect x="22" y="48" width="736" height="85" rx="4" fill="#050A13" stroke="{COLORS['purple']}"/>
-    <text x="38" y="72" font-size="11" fill="{COLORS['purple']}">zibgame@startup:~$</text>
-    <text x="191" y="72" font-size="11" fill="{COLORS['text']}">cat startup.txt</text>
-    <text x="38" y="99" class="sans" font-size="14" font-weight="700" fill="{COLORS['green']}">Founder of StarScale, the workspace for independent Etsy sellers.</text>
-    <text x="38" y="119" font-size="10" fill="{COLORS['muted']}">AI photos / listings / orders / automation / profit</text>
-    <rect class="blink" x="344" y="110" width="6" height="11" fill="{COLORS['cyan']}"/>
-    <g transform="translate(680 60) scale(.166) translate(-20 -36)"><path d="{symbol}" fill="url(#starscale)"/></g>
-    <text x="22" y="157" class="micro muted">— ZIBRIAN CADINOT —</text>
-    <text x="758" y="157" text-anchor="end" class="micro" fill="{COLORS['pink']}">OPEN STARSCALE.APP ↗</text>
-    """
-    return document(WIDTH, 170, body)
-
-
 def colored_svg_uri(path: Path, color: str) -> str:
     source = path.read_text(encoding="utf-8")
     source = source.replace("<svg ", f'<svg fill="{color}" ', 1)
@@ -373,6 +351,7 @@ def render_all(stats: dict, languages: list[tuple[str, float]], calendar: list[i
         "PERSONAL PROJECTS", "04", "WORK://SELECTED",
     ))
     write(GENERATED / "currently.svg", currently())
+    from .startup import startup  # It uses the frame of this module.
     write(GENERATED / "startup.svg", startup())
     write(GENERATED / "telemetry.svg", telemetry(stats, languages, calendar))
 
