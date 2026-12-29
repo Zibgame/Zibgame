@@ -34,7 +34,7 @@ def startup() -> str:
     <path transform="translate(174 96)" d="{words['founder']}" fill="{PAPER}"/>
     <path transform="translate(172 144)" d="{words['starscale']}" fill="{SKY}"/>
     <text x="175" y="173" class="sans" font-size="13" fill="#A9B6CC">The workspace for independent Etsy sellers.</text>
-    {_field()}
+    <g transform="translate(583 59) scale(.8) translate(-558 -44)">{_field()}</g>
     <text x="22" y="217" class="micro muted">— ZIBRIAN CADINOT —</text>
     <text x="758" y="217" text-anchor="end" class="micro" fill="{COLORS['cyan']}">OPEN STARSCALE.APP ↗</text>
     """
