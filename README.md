@@ -73,6 +73,10 @@
 
 </details>
 
+## Startup project
+
+**Founder of [StarScale](https://starscale.app)** — a startup project: one workspace for independent Etsy sellers, from AI listing photos to orders, automation and real profit.
+
 ## Current focus
 
 <a id="current-focus-card" href="#current-focus-card" aria-label="Current focus"><img src="./assets/generated/currently.svg" alt="Current learning and engineering focus" width="100%"></a>
