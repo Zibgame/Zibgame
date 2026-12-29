@@ -296,34 +296,25 @@ def currently() -> str:
 
 
 def startup() -> str:
-    # The outline of the StarScale symbol, on its own 368 px square.
+    # Same card as currently(), with the StarScale symbol (drawn on its own 368 px square) at the end of the line.
     symbol = "M348 55 L213 171 C205 178 194 179 183 174 L100 124 L154 208 C160 218 160 229 153 240 L60 384 L194 274 C205 265 216 264 229 271 L318 324 L257 234 C250 225 250 215 256 205 Z"
-    chips = ""
-    x = 164
-    for name, color in (("AI PHOTOS", "cyan"), ("LISTINGS", "blue"), ("ORDERS", "cyan2"), ("AUTOMATION", "purple"), ("PROFIT", "green")):
-        width = 22 + len(name) * 6.6
-        chips += f'<rect x="{x:.1f}" y="143" width="{width:.1f}" height="20" rx="3" fill="#050A13" stroke="{COLORS[color]}" stroke-opacity=".55"/><text x="{x + width / 2:.1f}" y="156.5" text-anchor="middle" font-size="9" letter-spacing=".9" fill="{COLORS[color]}">{name}</text>'
-        x += width + 9
-    body = frame(204, "STARSCALE://FOUNDER", "05.1 // 🚀 STARTUP") + f"""
+    body = frame(170, "NOW://BUILDING", "🚀 STARTUP") + f"""
     <defs>
       <linearGradient id="starscale" gradientUnits="userSpaceOnUse" x1="87" y1="351" x2="320" y2="84">
-        <stop stop-color="#142CB3"/><stop offset=".44" stop-color="#2047FD"/><stop offset=".72" stop-color="#3064FF"/><stop offset="1" stop-color="#71B9FF"/>
+        <stop stop-color="#2047FD"/><stop offset=".6" stop-color="{COLORS['blue']}"/><stop offset="1" stop-color="{COLORS['cyan']}"/>
       </linearGradient>
     </defs>
-    <rect x="22" y="48" width="736" height="125" rx="4" fill="#050A13" stroke="{COLORS['blue']}"/>
-    <rect x="23" y="49" width="122" height="123" rx="3" fill="url(#grid)"/>
-    <path d="M145 48V173" stroke="{COLORS['line']}"/>
-    <g transform="translate(36 62) scale(.264) translate(-20 -36)"><path class="pulse" d="{symbol}" fill="#2047FD" filter="url(#glow)" opacity=".5"/><path d="{symbol}" fill="url(#starscale)"/></g>
-    <text x="164" y="71" font-size="11" fill="{COLORS['purple']}">zibgame@startup:~$</text>
-    <text x="294" y="71" font-size="11" fill="{COLORS['text']}">whoami</text>
-    <rect class="blink" x="339" y="61" width="7" height="13" fill="{COLORS['cyan']}"/>
-    <text x="164" y="104" class="sans" font-size="23" font-weight="700" fill="{COLORS['text']}">Founder of <tspan class="sans" fill="#71B9FF">StarScale</tspan></text>
-    <text x="164" y="127" class="sans" font-size="13" fill="{COLORS['muted']}">One workspace for independent Etsy sellers, from the first idea to the final parcel.</text>
-    {chips}
-    <text x="22" y="192" class="micro muted">STARTUP PROJECT // BUILT FROM SCRATCH</text>
-    <text x="758" y="192" text-anchor="end" class="micro" fill="{COLORS['cyan']}">OPEN STARSCALE.APP ↗</text>
+    <rect x="22" y="48" width="736" height="85" rx="4" fill="#050A13" stroke="{COLORS['purple']}"/>
+    <text x="38" y="72" font-size="11" fill="{COLORS['purple']}">zibgame@startup:~$</text>
+    <text x="191" y="72" font-size="11" fill="{COLORS['text']}">cat startup.txt</text>
+    <text x="38" y="99" class="sans" font-size="14" font-weight="700" fill="{COLORS['green']}">Founder of StarScale, the workspace for independent Etsy sellers.</text>
+    <text x="38" y="119" font-size="10" fill="{COLORS['muted']}">AI photos / listings / orders / automation / profit</text>
+    <rect class="blink" x="344" y="110" width="6" height="11" fill="{COLORS['cyan']}"/>
+    <g transform="translate(680 60) scale(.166) translate(-20 -36)"><path d="{symbol}" fill="url(#starscale)"/></g>
+    <text x="22" y="157" class="micro muted">— ZIBRIAN CADINOT —</text>
+    <text x="758" y="157" text-anchor="end" class="micro" fill="{COLORS['pink']}">OPEN STARSCALE.APP ↗</text>
     """
-    return document(WIDTH, 204, body)
+    return document(WIDTH, 170, body)
 
 
 def colored_svg_uri(path: Path, color: str) -> str:

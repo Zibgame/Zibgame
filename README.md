@@ -77,7 +77,7 @@
 
 <a id="current-focus-card" href="#current-focus-card" aria-label="Current focus"><img src="./assets/generated/currently.svg" alt="Current learning and engineering focus" width="100%"></a>
 
-## Current startup
+## Startup
 
 <a id="current-startup-card" href="https://starscale.app" aria-label="StarScale, current startup"><img src="./assets/generated/startup.svg" alt="Zibrian Cadinot, founder of StarScale — one workspace for independent Etsy sellers: AI photos, listings, orders, automation and profit" width="100%"></a>
 
